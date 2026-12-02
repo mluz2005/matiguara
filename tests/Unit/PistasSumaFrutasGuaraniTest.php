@@ -103,8 +103,8 @@ class PistasSumaFrutasGuaraniTest extends TestCase
         $gn = array_column(AyudaJuegos::pasosDe('Flash Matemático'), 'gn');
         $this->assertSame([
             '¡Emaña umi papapýre!',
-            'Okañy hikuái. ¡Eñemandu\'a!',
-            'Epoko mbohováire.',
+            'Okañy hikuái. ¡ndemandu\'ake!',
+            'Epoko ñembohováire.',
         ], $gn);
     }
 }

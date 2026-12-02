@@ -16,8 +16,8 @@ class AyudaFlashGuaraniTest extends TestCase
 
         $this->assertSame([
             '¡Emaña umi papapýre!',
-            "Okañy hikuái. ¡Eñemandu'a!",
-            'Epoko mbohováire.',
+            "Okañy hikuái. ¡ndemandu'ake!",
+            'Epoko ñembohováire.',
         ], $gn);
     }
 }

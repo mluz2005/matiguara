@@ -23,7 +23,7 @@ final class TextosComunes
         'consejo2'           => ['es' => '🤸 Estirá los brazos y las piernas.', 'gn' => '🤸 Eipyso nde jyva ha nde retyma.'],   // COM-DES-05
         'consejo3'           => ['es' => '💧 Tomá un poco de agua.', 'gn' => '💧 E\'u michĩmi y.'],   // COM-DES-06
         'volvemos'           => ['es' => 'Volvemos a jugar en', 'gn' => 'Ñañembosarái jeýta'],   // COM-DES-07
-        'minutos'            => ['es' => '{n} min', 'gn' => '{n} aravo\'i'],   // COM-DES-08
+        'minutos'            => ['es' => '{n} min', 'gn' => '{n} epytu\'u'],   // COM-DES-08
         'listo'              => ['es' => '¡Listo!', 'gn' => '¡Oĩmbáma!'],   // COM-DES-09
         'volver'             => ['es' => '🎮 ¡Volver a jugar!', 'gn' => '🎮 ¡Ñañembosarái jey!'],   // COM-DES-10
         'imagen'             => ['es' => 'Mati durmiendo en su nido, bien abrigado', 'gn' => 'Mati oke haitypýpe, oñeñuvã porã'],   // COM-DES-12

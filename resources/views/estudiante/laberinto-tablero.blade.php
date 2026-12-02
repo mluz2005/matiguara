@@ -90,7 +90,7 @@
     <p class="gn">¡Opa ko ára pegua ñembosarái!</p>
     <p id="rest-t"></p>
     <p>Guardamos tu camino. Descansá un ratito y mirá lejos. <span class="gn">Roñongatu nde rape. Epytu'u sapy'ami ha emaña mombyry.</span></p>
-    <button class="btn gold big" id="rest-go" type="button"><span class="bl">Ir a descansar<small class="gn">Jaha ñapytu'u</small></span></button>
+    <button class="btn gold big" id="rest-go" type="button"><span class="bl">Ir a descansar<small class="gn">Jaha japytu'u</small></span></button>
    </div>
   </div>
 
@@ -137,5 +137,5 @@
 
 @push('scripts')
 <script>window.LB_CFG = @json($config);</script>
-<script src="{{ asset('js/laberinto-v2.js') }}?v=4"></script>
+<script src="{{ asset('js/laberinto-v2.js') }}?v=5"></script>
 @endpush

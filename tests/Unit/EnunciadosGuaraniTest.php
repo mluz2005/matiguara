@@ -72,7 +72,7 @@ class EnunciadosGuaraniTest extends TestCase
 
     public function test_flash_ejemplos_exactos_de_la_planilla()
     {
-        $this->assertSame("¡Emaña! mbohapy ha irundy. ¡Eñemandu'a hese!", EnunciadosGuarani::flashBase(1, 3, 4));
+        $this->assertSame("¡Emaña! mbohapy ha irundy. ¡Ndemandu'ake hese!", EnunciadosGuarani::flashBase(1, 3, 4));
         $this->assertSame("¡Pya'e! poteĩ ha irundy.", EnunciadosGuarani::flashBase(2, 6, 4));
         $this->assertSame('¡Flash! porundy ha mbohapy.', EnunciadosGuarani::flashBase(3, 9, 3));
         $this->assertSame('¡Flash! porundy ha po.', EnunciadosGuarani::flashBase(3, 9, 5));

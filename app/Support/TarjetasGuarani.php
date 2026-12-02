@@ -21,14 +21,14 @@ final class TarjetasGuarani
     public const OBJETOS = [
         'mochila' => 'Mochila',
         'lapiz' => 'Haiha',
-        'regla' => 'Regla',
+        'regla' => 'Mbojojaha',
         'tijera' => 'Jetapa',
         'crayon' => 'Crayón',
-        'cuaderno' => 'Kuatiajehaipyre',
+        'cuaderno' => 'Kuatiahai',
         'libro' => 'Aranduka',
         'lapicera' => 'Haiha syry',
         'carpeta' => 'Kuatiaryru',
-        'calculadora' => 'Papapyhára',
+        'calculadora' => 'Papapykuaaha',
     ];
 
     /** valor (0–9) => nombre_gn (formato «Papapy N (Numeral)») */

@@ -24,17 +24,17 @@ namespace App\Support;
 final class TextosCamino
 {
     public const NOMBRE_GN = "Tape mbo'ehaópe";
-    public const INSTRUCCIONES_GN = 'Eraha ne irũme ógagui mbo\'ehaópe. Peteĩ mba\'e ojokóramo nde rape, emyengovia pe apañuãi reipe\'a hag̃ua. ¡Embyaty chipa tape po\'ípe!';
+    public const INSTRUCCIONES_GN = 'Eraha ne irũme ógagui mbo\'ehaópe. Peteĩ mba\'e ojokóramo nde rapepe, emyengovia pe apañuãi reipe\'a hag̃ua. ¡Embyaty chipa tape po\'ípe!';
 
     /** Los 8 personajes de los problemas (los mismos en castellano y guaraní: CE-NOM-01). */
     public const PERSONAJES = ['Don Pedro', 'Ña Rosa', 'Tito', 'Mabel', 'Doña Elva', 'Juancito', 'Don Ramón', 'Tía Nena'];
 
     /** nombre_es de la medalla => [nombre_gn, descripcion_gn] */
     public const MEDALLAS = [
-        'Primer camino a la escuela' => ['Peteĩha tape mbo\'ehaópe', 'Eguahẽ mbo\'ehaópe peteĩha jey Tape mbo\'ehaópe-pe.'],
-        'Camino perfecto' => ['Tape iporãitereíva', 'Eguahẽ mbo\'ehaópe mbohapy mbyja ndive: pytyvõrã\'ỹre, hu\'y\'ỹre ha rehecha\'ỹre ñemyengovia.'],
-        'Chipero' => ['Chipero', 'Embyaty opaite chipa tape po\'ígui peteĩ tapépe.'],
-        'Maestro del camino' => ['Tape mbo\'ehára', 'Ehasa pe yvatekue paha Tape mbo\'ehaópe-pe.'],
+        'Primer camino a la escuela' => ['Peteĩ tape mbo\'ehaópe', 'Eguahẽ mbo\'ehaópe peteĩha jey Tape mbo\'ehaópe.'],
+        'Camino perfecto' => ['Tape iporãitereíva', 'Eguahẽ mbo\'ehaópe mbohapy mbyja ndive: pytyvõ\'ỹre, ha rehecha\'ỹre ñemyengovia.'],
+        'Chipero' => ['Chipero', 'Embyaty paite chipa tape po\'ígui.'],
+        'Maestro del camino' => ['Tape mbo\'ehára', 'Ehasa pe yvatekue paha Tape mbo\'ehaópe'],
     ];
 
     /**
@@ -43,14 +43,14 @@ final class TextosCamino
      * aparecen en el enunciado en castellano.
      */
     public const ENUNCIADOS = [
-        'suma_mandioca' => '{nombre} oguereko {n1} mandi\'o. Omono\'õ {n2} ve. ¿Mboy mandi\'o piko oguereko ko\'ágã?',
+        'suma_mandioca' => '{nombre} oguereko {n1} mandi\'o. Omono\'õ {n2} ve. ¿Mboy mandi\'o piko oguereko ko\'ángã?',
         'resta_pesca' => '{nombre} oipirakutu {n1} pira. Ohejajey {n2} ysyry\'ípe. ¿Mboy pira piko opyta chupe?',
-        'suma_corral' => 'Korápe oĩ {n1} vaka. Oike {n2} vaka ve. ¿Mboy vaka piko oĩ ko\'ágã?',
+        'suma_corral' => 'Korápe oĩ {n1} vaka. Oike {n2} vaka ve. ¿Mboy vaka piko oĩ ko\'ángã?',
         'resta_corral' => 'Korápe oĩ {n1} vaka. Osẽ {n2} vaka kapi\'ipépe. ¿Mboy vaka piko opyta korápe?',
         'falta_corral' => 'Korápe oĩ {n1} vaka. Ñemuha guasurã oñeikotevẽ {n2}. ¿Mboy vaka piko ofalta?',
-        'dos_pasos_vende_hornea' => '{nombre} oguereko {n1} chipa. Ohepyme\'ẽ {n2}. Upéi ombojy {n3} ve. ¿Mboy chipa piko oguereko ko\'ágã?',
-        'dos_pasos_hornea_vende' => '{nombre} oguereko {n1} chipa. Ombojy {n2} ve. Upéi ohepyme\'ẽ {n3}. ¿Mboy chipa piko oguereko ko\'ágã?',
-        'dos_pasos_falta' => '{nombre} oguereko {n1} chipa. Upéi ombojy {n2} ve. Peteĩ joguahára oipota {n3}. ¿Mboy chipa piko ofalta chupe?',
+        'dos_pasos_vende_hornea' => '{nombre} oguereko {n1} chipa. Ohepyme\'ẽ {n2}. Upéi ombojy {n3} ve. ¿Mboy chipa piko oguereko ko\'ángã?',
+        'dos_pasos_hornea_vende' => '{nombre} oguereko {n1} chipa. Ombojy {n2} ve. Upéi ohepyme\'ẽ {n3}. ¿Mboy chipa piko oguereko ko\'ángã?',
+        'dos_pasos_falta' => '{nombre} oguereko {n1} chipa. Upéi ombojy {n2} ve. Peteĩ joguahá oipota {n3}. ¿Mboy chipa piko ofalta chupe ko\'ángã?',
     ];
 
     /** Patrones del enunciado en castellano → plantilla (singular y plural: «1 vaca» / «2 vacas»). */

@@ -354,6 +354,7 @@
     });
     </script>
 
+    @include('partials.audio-gn')
     @stack('scripts')
 </body>
 </html>

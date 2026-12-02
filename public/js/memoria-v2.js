@@ -160,7 +160,7 @@
         mostrarCartel('overlayVistazo',
             guaraGrande('feliz') +
             '<h3>¡Memorizá bien las cartas!</h3>' +
-            lineaGn("¡Eñemandu'a porã umi kuatia'atãre!"));
+            lineaGn("¡Ndemandu'ake porã umi kuatia'atãre!"));
 
         setTimeout(function () {
             quitarCartel('overlayVistazo');
@@ -170,7 +170,7 @@
             // que nada se mueve de lugar.
             const caja = $('timerRing'), barra = $('timerBarra'), etiqueta = $('timerEtiqueta');
             caja.classList.add('vistazo');
-            if (etiqueta) etiqueta.textContent = "👀 ¡Memorizá! · ¡Eñemandu'a!";
+            if (etiqueta) etiqueta.textContent = "👀 ¡Memorizá! · ¡Ndemandu'ake!";
             barra.style.transition = 'none';
             barra.style.width = '100%';
             void barra.offsetWidth;

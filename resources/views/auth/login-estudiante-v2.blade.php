@@ -410,5 +410,6 @@ document.addEventListener('keydown', function (e) {
 pose('piensa', TX.burbujaError, 'uy');
 @endif
 </script>
+@include('partials.audio-gn')
 </body>
 </html>

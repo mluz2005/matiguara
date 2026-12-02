@@ -48,13 +48,13 @@ class FrutasJuego
         ['emoji' => '🍎', 'es' => 'manzana',  'es_pl' => 'manzanas',  'genero' => 'f', 'gn' => 'manzana'],
         ['emoji' => '🍌', 'es' => 'banana',   'es_pl' => 'bananas',   'genero' => 'f', 'gn' => 'pakova'],
         ['emoji' => '🍊', 'es' => 'naranja',  'es_pl' => 'naranjas',  'genero' => 'f', 'gn' => 'naranja'],
-        ['emoji' => '🍉', 'es' => 'sandía',   'es_pl' => 'sandías',   'genero' => 'f', 'gn' => 'sandía'],
-        ['emoji' => '🥭', 'es' => 'mango',    'es_pl' => 'mangos',    'genero' => 'm', 'gn' => 'manga'],
-        ['emoji' => '🥥', 'es' => 'coco',     'es_pl' => 'cocos',     'genero' => 'm', 'gn' => 'koko'],
-        ['emoji' => '🍍', 'es' => 'piña',     'es_pl' => 'piñas',     'genero' => 'f', 'gn' => 'piña'],
+        ['emoji' => '🍉', 'es' => 'sandía',   'es_pl' => 'sandías',   'genero' => 'f', 'gn' => 'sandia'],
+        ['emoji' => '🥭', 'es' => 'mango',    'es_pl' => 'mangos',    'genero' => 'm', 'gn' => 'mango'],
+        ['emoji' => '🥥', 'es' => 'coco',     'es_pl' => 'cocos',     'genero' => 'm', 'gn' => 'mbokaja'],
+        ['emoji' => '🍍', 'es' => 'piña',     'es_pl' => 'piñas',     'genero' => 'f', 'gn' => 'avakachi'],
         ['emoji' => '🍐', 'es' => 'guayaba',  'es_pl' => 'guayabas',  'genero' => 'f', 'gn' => 'arasa'],
         ['emoji' => '🍋', 'es' => 'limón',    'es_pl' => 'limones',   'genero' => 'm', 'gn' => 'limõ'],
-        ['emoji' => '🥑', 'es' => 'palta',    'es_pl' => 'paltas',    'genero' => 'f', 'gn' => 'palta'],
+        ['emoji' => '🥑', 'es' => 'palta',    'es_pl' => 'paltas',    'genero' => 'f', 'gn' => 'aguakáte'],
     ];
 
     /**
@@ -62,7 +62,7 @@ class FrutasJuego
      *   {fruta} = nombre de la fruta   {a} = cantidad inicial   {b} = cantidad que se saca
      */
     private const FRASES_GN = [
-        'suma'  => '¿Mboy {fruta} oĩ opaite?',
+        'suma'  => '¿Mboy {fruta} yva oĩ?',
         'resta' => 'Oĩ {a} {fruta}. Ojepe\'a {b}. ¿Mboy opyta?',
     ];
 

@@ -46,6 +46,7 @@ class Usuario extends Authenticatable
      */
     protected $hidden = [
         'password_hash',
+        'remember_token',   // token de «Recordarme» (columna agregada el 02/12/2026)
     ];
 
     protected $casts = [
