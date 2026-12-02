@@ -27,8 +27,8 @@ class TextosComunesTest extends TestCase
         $this->assertSame('🤸 Eipyso nde jyva ha nde retyma.', $d['consejo2']['gn']);
         $this->assertSame("💧 E'u michĩmi y.", $d['consejo3']['gn']);
         $this->assertSame('Ñañembosarái jeýta', $d['volvemos']['gn']);
-        $this->assertSame("{n} aravo'i", $d['minutos']['gn']);
-        $this->assertSame('3 aravo\'i', T::rellenar($d['minutos']['gn'], ['n' => 3]));
+        $this->assertSame("{n} epytu'u", $d['minutos']['gn']);
+        $this->assertSame('3 epytu\'u', T::rellenar($d['minutos']['gn'], ['n' => 3]));
         $this->assertSame('¡Oĩmbáma!', $d['listo']['gn']);
         $this->assertSame('🎮 ¡Ñañembosarái jey!', $d['volver']['gn']);
         $this->assertSame('Mati oke haitypýpe, oñeñuvã porã', $d['imagen']['gn']);

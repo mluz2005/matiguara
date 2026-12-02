@@ -53,7 +53,7 @@ class MemoriaJuegoSeeder extends Seeder
             'nombre_es'        => 'Encuentra el par',
             'nombre_gn'        => 'Ejuhu iñirũ ojoguáva',
             'instrucciones_es' => 'Volteá dos cartas y encontrá los pares idénticos antes de que se acabe el tiempo.',
-            'instrucciones_gn' => "Embojere mokõi kuatia'atã ha ejuhu umi ojoguáva opa mboyve aravo.",
+            'instrucciones_gn' => "Embojere mokõi kuatiañembosarai ha ejuhu umi ojoguáva opa mboyve aravo.",
             'activo'           => true,
             'dias_reinicio_racha' => null,
         ]);
@@ -62,14 +62,14 @@ class MemoriaJuegoSeeder extends Seeder
         $objetos = [
             ['valor' => 'mochila',     'es' => 'Mochila',     'gn' => 'Mochila',           'emoji' => '🎒'],
             ['valor' => 'lapiz',       'es' => 'Lápiz',       'gn' => 'Haiha',     'emoji' => '✏️'],
-            ['valor' => 'regla',       'es' => 'Regla',       'gn' => 'Regla',              'emoji' => '📏'],
+            ['valor' => 'regla',       'es' => 'Regla',       'gn' => 'Mbojojaha',              'emoji' => '📏'],
             ['valor' => 'tijera',      'es' => 'Tijera',      'gn' => 'Jetapa',             'emoji' => '✂️'],
             ['valor' => 'crayon',      'es' => 'Crayón',      'gn' => 'Crayón',             'emoji' => '🖍️'],
-            ['valor' => 'cuaderno',    'es' => 'Cuaderno',    'gn' => 'Kuatiajehaipyre',        'emoji' => '📓'],
+            ['valor' => 'cuaderno',    'es' => 'Cuaderno',    'gn' => 'Kuatiahai',        'emoji' => '📓'],
             ['valor' => 'libro',       'es' => 'Libro',       'gn' => 'Aranduka',           'emoji' => '📚'],
             ['valor' => 'lapicera',    'es' => 'Lapicera',    'gn' => 'Haiha syry',           'emoji' => '🖊️'],
             ['valor' => 'carpeta',     'es' => 'Carpeta',     'gn' => 'Kuatiaryru',            'emoji' => '📁'],
-            ['valor' => 'calculadora','es' => 'Calculadora', 'gn' => 'Papapyhára',        'emoji' => '🧮'],
+            ['valor' => 'calculadora','es' => 'Calculadora', 'gn' => 'Papapykuaaha',        'emoji' => '🧮'],
         ];
 
         // ── 4. Pool de números 0-9 (numeral ↔ cantidad) ────────────────────

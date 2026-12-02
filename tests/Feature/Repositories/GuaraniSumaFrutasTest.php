@@ -119,7 +119,7 @@ class GuaraniSumaFrutasTest extends RepositorioTestCase
     public function test_flash_los_seeders_dejan_el_guarani_revisado()
     {
         $flash = Juego::where('nombre_es', 'Flash Matemático')->firstOrFail();
-        $this->assertSame("¡Emaña porã umi papapýre, okañýta hína! Eñemandu'a hesekuéra ha eiporavo osẽva.", $flash->instrucciones_gn);
+        $this->assertSame("¡Emaña porã umi papapýre, okañýta hína! Ndemandu'ake hesekuéra ha eiporavo osẽva.", $flash->instrucciones_gn);
 
         $e = ContenidoNivel::where('valor_a', 9)->where('valor_b', 5)->where('operador', '+')
             ->whereHas('nivel', fn ($q) => $q->where('juego_id', $flash->id)->where('grado', 1)->where('numero_nivel', 3))

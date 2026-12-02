@@ -21,7 +21,7 @@ class TextosNumerosTest extends TestCase
     {
         $this->assertSame('Mati ha papapykuéra', T::NOMBRE_GN);
         $this->assertSame(
-            "Eguata Mati ndive ka'aguýre. Peteĩteĩ tendápe oĩ papapy ha hetakue: epoko mbohovái ndéve iporãvéva. ¡Ndaipóri kyta ni jopói, ñembosarái añónte!",
+            "Eguata Mati ndive ka'aguýre. Peteĩ tendápe oĩ heta papapy: epoko mbohovái ndéve iporãvéva. ¡Ndaipóri kyta, ñembosarái añónte!",
             T::INSTRUCCIONES_GN
         );
     }
@@ -29,7 +29,7 @@ class TextosNumerosTest extends TestCase
     public function test_los_tres_viajes()
     {
         $this->assertSame(
-            ['Umi techaukaha', 'Umi hetakue', "Umi mbojuaju ha jepe'a rechaukaha"],
+            ['Umi techaukaha', 'Umi hetakue', "Umi signo-kuera"],
             array_column(T::VIAJES, 'gn')
         );
     }
@@ -37,8 +37,8 @@ class TextosNumerosTest extends TestCase
     public function test_titulos_de_las_diez_partes()
     {
         $this->assertSame([
-            "Ñembosako'i", "Papapy ha yvyra'i", "Yvyra'i ha papapy", '¿Moõpa oĩ hetave kyta?', '¿Mávapa tuichave?',
-            "Kyta pya'eterei", 'Papapy tysýi', 'Ofalta peteĩ techaukaha', "Papapy apo yvyra'i ndive", 'Ñemohenda papapykuéra',
+            "Ñembyaku", "Papapy ha yvyra'i", "Yvyra'i ha papapy", '¿Moõpa oĩ hetave kyta?', '¿Mávapa tuichave?',
+            "Kyta pya'eterei", 'Papapy tysýi', 'Ofalta peteĩ techaukaha', "Papapy yvyra'i ndive", 'Ñemohenda papapykuéra',
         ], array_column(T::PARTES, 'gn'));
     }
 
@@ -47,16 +47,16 @@ class TextosNumerosTest extends TestCase
         $this->assertCount(10, T::PARTES);
         $this->assertSame("¡Mba'éichapa! Che ha'e Mati. Epoko muãre ojehecha jave.", T::PARTES[1]['ign']);
         $this->assertSame("Emaña papapýre. Epoko yvyra'i atýre oguerekóva upe hetakue.", T::PARTES[2]['ign']);
-        $this->assertSame('Natekotevẽi reipapa. Epoko pe yke oguerekóva hetave kyta.', T::PARTES[4]['ign']);
+        $this->assertSame('Ndatekotevẽi reipapa. Epoko pe ijykepe oguerekóva hetave kyta.', T::PARTES[4]['ign']);
         $this->assertSame("Umi kyta ojehecha sapy'ami ha okañy. ¿Mboýpa rehecha? Epoko papapýre.", T::PARTES[6]['ign']);
-        $this->assertSame("Papapy apópe ofalta peteĩ techaukaha. Epoko techaukaha oúvare: mbojuaju térã jepe'a.", T::PARTES[8]['ign']);
-        $this->assertSame('Umi papapy oho hendápe porã. ¿Mávapa ofalta? Epoko hese.', T::PARTES[10]['ign']);
+        $this->assertSame("Papapy apópe ofalta peteĩ techaukaha. Epoko pe techaukaha oikovare.", T::PARTES[8]['ign']);
+        $this->assertSame('Umi papapy oho hendá porãpe. ¿Mávapa ofalta? Epoko hese.', T::PARTES[10]['ign']);
     }
 
     public function test_figuritas()
     {
         $this->assertSame(
-            ['jaguarete', "kapi'yva", 'tatu', 'ñandu', 'jakare', 'tukã', 'mborevi', 'mainumby', 'karumbe'],
+            ['pe jaguarete', "pe kapi'yva", 'pe tatu', 'pe ñandu', 'pe jakare', 'pe tukã', 'pe mborevi', 'pe mainumby', 'pe karumbe'],
             array_column(T::FIGURITAS, 'gn')
         );
     }
@@ -72,15 +72,15 @@ class TextosNumerosTest extends TestCase
             $this->assertNotSame('', $t['gn'], "PRE $k gn");
         }
         $this->assertSame('¡Epoko tesapépe!', T::PREGUNTAS['luz']['gn']);
-        $this->assertSame("¿Mba'e techaukahápa ofalta?", T::PREGUNTAS['signo']['gn']);
-        $this->assertSame("¡Ñapytu'u!", T::UI['descTitulo']['gn']);
+        $this->assertSame("¿Mba'e signo ofalta?", T::PREGUNTAS['signo']['gn']);
+        $this->assertSame("¡Ñapytu'uma!", T::UI['descTitulo']['gn']);
     }
 
     public function test_los_marcadores_se_rellenan_en_cada_lengua()
     {
         $v = T::VIAJES[2];
         $this->assertSame(
-            "Ko árape jaha jeguatápe ka'aguýre: Umi hetakue. Epoko pe ndéve iporãvéva. ¡Ndaipóri kyta!",
+            "Ko árape jaha jaguatá ka'aguýre: Umi hetakue. Epoko pe ndéve iporãvéva. ¡Ndaipóri kyta!",
             T::rellenar(T::UI['intro']['gn'], ['viaje' => $v['gn']])
         );
         $this->assertSame(
@@ -102,8 +102,8 @@ class TextosNumerosTest extends TestCase
         $this->assertSame([
             "Eguata Mati ndive ka'aguýre ha emaña umi papapýre.",
             'Epoko mbohovái ndéve iporãvéva. Ndaipóri kyta.',
-            'Ejapo ikatúva. ¡Iporã ndereikuaáiramo peteĩ!',
-            "Opa vove jeguata reraha peteĩ ta'anga ka'aguypegua.",
+            'Ejapo ikatúva.!',
+            "Opa vove jeguata rerahata peteĩ ta'anga ka'aguypegua.",
         ], $gn);
     }
 

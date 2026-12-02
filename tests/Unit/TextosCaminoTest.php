@@ -23,7 +23,7 @@ class TextosCaminoTest extends TestCase
     public function test_las_8_historias_se_arman_desde_el_castellano()
     {
         $this->assertSame(
-            "Don Pedro oguereko 7 mandi'o. Omono'õ 1 ve. ¿Mboy mandi'o piko oguereko ko'ágã?",
+            "Don Pedro oguereko 7 mandi'o. Omono'õ 1 ve. ¿Mboy mandi'o piko oguereko ko'ángã?",
             TextosCamino::enunciado('Don Pedro tiene 7 mandiocas. Cosecha 1 más. ¿Cuántas mandiocas tiene ahora?')
         );
         $this->assertSame(
@@ -31,7 +31,7 @@ class TextosCaminoTest extends TestCase
             TextosCamino::enunciado('Tito pescó 96 peces. Devuelve 6 al arroyo. ¿Cuántos peces le quedan?')
         );
         $this->assertSame(
-            "Korápe oĩ 12 vaka. Oike 5 vaka ve. ¿Mboy vaka piko oĩ ko'ágã?",
+            "Korápe oĩ 12 vaka. Oike 5 vaka ve. ¿Mboy vaka piko oĩ ko'ángã?",
             TextosCamino::enunciado('En el corral hay 12 vacas. Entran 5 vacas más. ¿Cuántas vacas hay ahora?')
         );
         $this->assertSame(
@@ -43,15 +43,15 @@ class TextosCaminoTest extends TestCase
             TextosCamino::enunciado('En el corral hay 9 vacas. Para la feria hacen falta 15. ¿Cuántas vacas faltan?')
         );
         $this->assertSame(
-            "Don Ramón oguereko 620 chipa. Ohepyme'ẽ 514. Upéi ombojy 227 ve. ¿Mboy chipa piko oguereko ko'ágã?",
+            "Don Ramón oguereko 620 chipa. Ohepyme'ẽ 514. Upéi ombojy 227 ve. ¿Mboy chipa piko oguereko ko'ángã?",
             TextosCamino::enunciado('Don Ramón tiene 620 chipas. Vende 514. Después hornea 227 más. ¿Cuántas chipas tiene ahora?')
         );
         $this->assertSame(
-            "Mabel oguereko 40 chipa. Ombojy 12 ve. Upéi ohepyme'ẽ 30. ¿Mboy chipa piko oguereko ko'ágã?",
+            "Mabel oguereko 40 chipa. Ombojy 12 ve. Upéi ohepyme'ẽ 30. ¿Mboy chipa piko oguereko ko'ángã?",
             TextosCamino::enunciado('Mabel tiene 40 chipas. Hornea 12 más. Después vende 30. ¿Cuántas chipas tiene ahora?')
         );
         $this->assertSame(
-            "Tía Nena oguereko 5 chipa. Upéi ombojy 6 ve. Peteĩ joguahára oipota 20. ¿Mboy chipa piko ofalta chupe?",
+            "Tía Nena oguereko 5 chipa. Upéi ombojy 6 ve. Peteĩ joguahá oipota 20. ¿Mboy chipa piko ofalta chupe ko'ángã?",
             TextosCamino::enunciado('Tía Nena tiene 5 chipas. Después hornea 6 más. Un cliente quiere 20. ¿Cuántas chipas le faltan?')
         );
     }
@@ -134,7 +134,7 @@ class TextosCaminoTest extends TestCase
 
         foreach ([
             "Héẽ, aiporúta pe hu'y", 'Nahániri, aháta che año', '🧭 ¿Moõrupi?', '💡 Pytyvõrã', "🔢 Ta'anga", '🔊 Ehendu', 'Eseguí ➜',
-            "Eha'ã jey", "Jaha ñapytu'u", '¡Opa ko ára pegua ñembosarái!', "Roñongatu nde rape. Epytu'u sapy'ami ha emaña mombyry.",
+            "Eha'ã jey", "Jaha japytu'u", '¡Opa ko ára pegua ñembosarái!', "Roñongatu nde rape. Epytu'u sapy'ami ha emaña mombyry.",
             'Kyta', 'id="arr-gn"',
         ] as $texto) {
             $this->assertStringContainsString($texto, $blade, $texto);

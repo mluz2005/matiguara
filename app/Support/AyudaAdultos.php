@@ -243,6 +243,7 @@ class AyudaAdultos
                  '**No reemplaza a un profesional.** Si pese al apoyo en el aula la dificultad persiste, consultar a un profesional es una decisión de la familia, con orientación de la dirección. La herramienta no la toma ni la recomienda.',
                  '**Está en etapa de piloto.** Todavía no fue validada con niños paraguayos y los cortes del semáforo son provisorios: un niño con buenas notas puede salir amarillo y uno con dificultades puede salir verde. Por eso tu mirada es lo que completa el semáforo.',
                  '**No suma puntos, medallas ni rachas** y no aparece en **Ver progreso**: sus resultados se ven solo en **Atención numérica**. Si querés, podés desactivarlo para tu grado en **Configurar Juegos**.',
+                 'Tiene una **música de fondo suave**, para amenizar el juego, que no cambia según las respuestas del niño. Se apaga con el botón **🎵** de la parte de arriba.',
                  'La lista de **Atención numérica** trae, al pie, un resumen de cómo se calcula. Las secciones siguientes lo explican con más detalle.',
              ]],
 

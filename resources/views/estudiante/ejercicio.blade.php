@@ -56,7 +56,7 @@
     $flashOcultoGn = '¿Mboýpa osẽ?';
     if ($esFlash) {
         $textoEs = '¡Mirá! ¡Memorizalo!';
-        $textoGn = "¡Emaña! ¡Eñemandu'a hese!";
+        $textoGn = "¡Emaña! ¡Ndemandu'ake hese!";
     }
     $mundoEj = $esFlash ? 'F' : 'S';
     $ult     = session('ultimo_resultado');
@@ -129,7 +129,7 @@
         {{-- COUNTDOWN — solo para Flash Matemático ─────────────────────── --}}
         @if($nivel->tiempo_mostrar_ms)
             <div class="mv2-cuenta" id="countdownRing">
-                <span class="et" id="countdownEtiqueta">⚡ ¡Memorizá! · ¡Eñemandu'a!</span>
+                <span class="et" id="countdownEtiqueta">⚡ ¡Memorizá! · ¡Ndemandu'ake!</span>
                 <div class="pista"><div id="countdownBarra"></div></div>
                 <b class="n" id="countdownNumero">{{ intdiv($tiempoFlashMs, 1000) }}</b>
             </div>

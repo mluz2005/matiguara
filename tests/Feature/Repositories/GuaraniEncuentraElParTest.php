@@ -37,7 +37,7 @@ class GuaraniEncuentraElParTest extends RepositorioTestCase
     public function test_el_seeder_deja_el_guarani_revisado()
     {
         $this->assertSame('Ejuhu iñirũ ojoguáva', $this->juego()->nombre_gn);
-        $this->assertSame("Embojere mokõi kuatia'atã ha ejuhu umi ojoguáva opa mboyve aravo.", $this->juego()->instrucciones_gn);
+        $this->assertSame("Embojere mokõi kuatiañembosarai ha ejuhu umi ojoguáva opa mboyve aravo.", $this->juego()->instrucciones_gn);
 
         $this->assertGreaterThan(0, $this->tarjetas()->count());
         foreach ($this->tarjetas() as $t) {

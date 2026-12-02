@@ -42,9 +42,11 @@
         <div class="card-body">
             <h2 class="h5 fw-bold" style="color:#1B3361">¿Qué es?</h2>
             <p class="mb-0" style="color:#1F2937">
-                MatiGuarã convierte la práctica de la matemática en un juego. Tiene tres juegos
-                (Suma de Frutas, Flash Matemático y Encuentra el par), niveles que se adaptan
-                a cada niño, medallas y un panel para docentes y familias que muestra el avance.
+                MatiGuarã convierte la práctica de la matemática en un juego. Tiene cuatro juegos
+                (Suma de Frutas, Flash Matemático, Encuentra el par y El camino a la escuela),
+                niveles que se adaptan a cada niño, medallas y un panel para docentes y familias
+                que muestra el avance. Además incluye «Mati y los números», una herramienta con la
+                que la docente observa la atención numérica de sus estudiantes.
             </p>
         </div>
     </div>

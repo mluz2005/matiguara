@@ -124,5 +124,6 @@
         }
     }
 </script>
+@include('partials.audio-gn')
 </body>
 </html>

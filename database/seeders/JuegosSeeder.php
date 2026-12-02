@@ -67,7 +67,7 @@ class JuegosSeeder extends Seeder
             'nombre_es'          => 'Flash Matemático',
             'nombre_gn'          => 'Papapy Pya\'e',
             'instrucciones_es'   => '¡Mirá bien los números, van a desaparecer! Recordalos y elegí el resultado.',
-            'instrucciones_gn'   => '¡Emaña porã umi papapýre, okañýta hína! Eñemandu\'a hesekuéra ha eiporavo osẽva.',
+            'instrucciones_gn'   => '¡Emaña porã umi papapýre, okañýta hína! Ndemandu\'ake hesekuéra ha eiporavo osẽva.',
             'activo'             => true,
             'dias_reinicio_racha'=> null,
         ]);
@@ -162,11 +162,11 @@ class JuegosSeeder extends Seeder
         ]);
 
         $this->insertarEjercicios($n1->id, [
-            [3, 4, '7',  '¡Mirá! 3 más 4. ¡Memorizalo!', '¡Emaña! mbohapy ha irundy. ¡Eñemandu\'a hese!', [7,6,8,5]],
-            [2, 5, '7',  '¡Mirá! 2 más 5. ¡Memorizalo!', '¡Emaña! mokõi ha po. ¡Eñemandu\'a hese!',       [7,8,6,9]],
-            [4, 3, '7',  '¡Mirá! 4 más 3. ¡Memorizalo!', '¡Emaña! irundy ha mbohapy. ¡Eñemandu\'a hese!',[7,6,8,5]],
-            [1, 5, '6',  '¡Mirá! 1 más 5. ¡Memorizalo!', '¡Emaña! peteĩ ha po. ¡Eñemandu\'a hese!',      [6,5,7,4]],
-            [5, 3, '8',  '¡Mirá! 5 más 3. ¡Memorizalo!', '¡Emaña! po ha mbohapy. ¡Eñemandu\'a hese!',    [8,7,9,6]],
+            [3, 4, '7',  '¡Mirá! 3 más 4. ¡Memorizalo!', '¡Emaña! mbohapy ha irundy. ¡Ndemandu\'ake hese!', [7,6,8,5]],
+            [2, 5, '7',  '¡Mirá! 2 más 5. ¡Memorizalo!', '¡Emaña! mokõi ha po. ¡Ndemandu\'ake hese!',       [7,8,6,9]],
+            [4, 3, '7',  '¡Mirá! 4 más 3. ¡Memorizalo!', '¡Emaña! irundy ha mbohapy. ¡Ndemandu\'ake hese!',[7,6,8,5]],
+            [1, 5, '6',  '¡Mirá! 1 más 5. ¡Memorizalo!', '¡Emaña! peteĩ ha po. ¡Ndemandu\'ake hese!',      [6,5,7,4]],
+            [5, 3, '8',  '¡Mirá! 5 más 3. ¡Memorizalo!', '¡Emaña! po ha mbohapy. ¡Ndemandu\'ake hese!',    [8,7,9,6]],
         ]);
 
         // ── NIVEL 2 — 6 segundos visibles (dificultad 3) ─────────────────

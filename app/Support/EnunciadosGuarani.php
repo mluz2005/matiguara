@@ -56,11 +56,11 @@ final class EnunciadosGuarani
      * (Flash oculta la cuenta); queda guardado para reportes y como respaldo.
      */
     public const FLASH_BASE = [
-        '1|3|4' => "¡Emaña! mbohapy ha irundy. ¡Eñemandu'a hese!",
-        '1|2|5' => "¡Emaña! mokõi ha po. ¡Eñemandu'a hese!",
-        '1|4|3' => "¡Emaña! irundy ha mbohapy. ¡Eñemandu'a hese!",
-        '1|1|5' => "¡Emaña! peteĩ ha po. ¡Eñemandu'a hese!",
-        '1|5|3' => "¡Emaña! po ha mbohapy. ¡Eñemandu'a hese!",
+        '1|3|4' => "¡Emaña! mbohapy ha irundy. ¡Ndemandu'ake hese!",
+        '1|2|5' => "¡Emaña! mokõi ha po. ¡Ndemandu'ake hese!",
+        '1|4|3' => "¡Emaña! irundy ha mbohapy. ¡Ndemandu'ake hese!",
+        '1|1|5' => "¡Emaña! peteĩ ha po. ¡Ndemandu'ake hese!",
+        '1|5|3' => "¡Emaña! po ha mbohapy. ¡Ndemandu'ake hese!",
         '2|6|4' => "¡Pya'e! poteĩ ha irundy.",
         '2|7|2' => "¡Pya'e! pokõi ha mokõi.",
         '2|5|5' => "¡Pya'e! po ha po.",

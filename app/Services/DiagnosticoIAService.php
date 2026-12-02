@@ -434,8 +434,8 @@ PROMPT;
      */
     private function validarYExtraer(string $textoApi): array
     {
-        // Limpiar posibles bloques de código Markdown (json ... )
-        $textoLimpio = preg_replace('/(?:json)?\s*([\s\S]*?)/', '$1', $textoApi);
+        // Limpiar posibles bloques de código Markdown (```json ... ```)
+        $textoLimpio = preg_replace('/```(?:json)?\s*([\s\S]*?)```/', '$1', $textoApi);
         $textoLimpio = trim($textoLimpio);
 
         // Intentar decodificar el JSON

@@ -3,7 +3,7 @@
 @section('titulo', '¡Terminaste!')
 
 {{--
-    VISTA: estudiante/resumen-v2.blade.php  (REDISEÑO VISUAL — los tres juegos)
+    VISTA: estudiante/resumen-v2.blade.php  (REDISEÑO VISUAL — los juegos con niveles)
     =========================================================================
     Reemplaza a resumen.blade.php. Recibe EXACTAMENTE las mismas variables
     ($sesion, $estudiante, $pctOk, $racha, $logrosNuevos, $duracion,
@@ -93,6 +93,10 @@
             <div class="mv2-res-superado">🎉 ¡Nivel {{ $sesion->nivel->numero_nivel }} superado!
                 <small class="mv2-gn-sub d-block">¡Nivel {{ $sesion->nivel->numero_nivel }} oñembohasa!</small>
             </div>
+            {{-- Sonido de nivel completado (los cuatro juegos con niveles; «Mati y los números» no pasa por esta pantalla) --}}
+            <audio id="snd-nivel" preload="auto">
+                <source src="{{ asset('audio/efectos/nivel_completado.mp3') }}" type="audio/mpeg">
+            </audio>
         @endif
 
         {{-- «El camino a la escuela»: ayudas y chipas del camino --}}
@@ -205,6 +209,19 @@
 
 @push('scripts')
 <script>
+@if($sesion->nivel_superado)
+// Sonido de nivel completado: respeta el botón de audio del encabezado y no falla si el navegador pide un toque antes.
+(function () {
+    try {
+        if (localStorage.getItem('matiguara_audio') === '0') return;
+        var a = document.getElementById('snd-nivel');
+        if (!a) return;
+        a.volume = 0.8;
+        var p = a.play();
+        if (p && p.catch) p.catch(function () {});
+    } catch (e) {}
+})();
+@endif
 // Festejo (adorno): lluvia de frutas y estrellas si salió bien. Respeta "menos movimiento".
 (function () {
     @if($pctOk >= 50)

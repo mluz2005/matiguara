@@ -6,7 +6,7 @@
 @section('musica_propia', '1')
 
 {{--
-    VISTA: estudiante/juegos-v2.blade.php  (REDISEÑO VISUAL — menú de los tres juegos)
+    VISTA: estudiante/juegos-v2.blade.php  (REDISEÑO VISUAL — menú de los juegos)
     =========================================================================
     Reemplaza a juegos.blade.php. Mismas variables ($juegos, $matricula,
     $rachas, $nivelesAbiertos), mismas rutas, misma lógica de niveles

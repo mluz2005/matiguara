@@ -49,7 +49,7 @@ class TarjetasGuaraniTest extends TestCase
     public function test_el_seeder_lleva_el_nombre_y_las_instrucciones_revisadas()
     {
         $this->assertStringContainsString("'nombre_gn'        => 'Ejuhu iñirũ ojoguáva'", $this->seeder());
-        $this->assertStringContainsString("Embojere mokõi kuatia'atã ha ejuhu umi ojoguáva opa mboyve aravo.", $this->seeder());
+        $this->assertStringContainsString("Embojere mokõi kuatiañembosarai ha ejuhu umi ojoguáva opa mboyve aravo.", $this->seeder());
     }
 
     public function test_nombre_devuelve_lo_revisado_o_null()
@@ -79,7 +79,7 @@ class TarjetasGuaraniTest extends TestCase
             $blade = file_get_contents(dirname(__DIR__, 2) . '/resources/views/estudiante/' . $vista);
             $this->assertStringContainsString("¡Mba'éichapa, {{", $blade, $vista);
             $this->assertStringContainsString('⏱ Tiempo · Aravo', $blade, $vista);
-            $this->assertStringContainsString("Embojere mokõi kuatia'atã ha ejuhu umi ojoguáva.", $blade, $vista);
+            $this->assertStringContainsString("Embojere mokõi kuatiañembosarai ha ejuhu umi ojoguáva.", $blade, $vista);
             $this->assertStringContainsString("'gn' => 'Ñanduti'", $blade, $vista);
         }
     }

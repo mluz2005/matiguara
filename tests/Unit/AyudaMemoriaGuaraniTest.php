@@ -15,10 +15,10 @@ class AyudaMemoriaGuaraniTest extends TestCase
         $gn = array_column(AyudaJuegos::pasosDe('Encuentra el par'), 'gn');
 
         $this->assertSame([
-            "Embojere mokõi kuatia'atã.",
+            "Embojere mokõi kuatiañembosarai.",
             'Ojojogua ramo, ¡opyta!',
-            "Peteĩteĩ mokõi ojoguáva rejuhúva ome'ẽ ndéve hetave aravo.",
-            'Ejuhupaite umi ojoguáva opa mboyve aravo.',
+            "Peteĩ mokõi ome'ẽ ndéve hetave aravo.",
+            'Ejuhupaite umi ojojoguáva opa mboyve aravo.',
         ], $gn);
     }
 }

@@ -131,7 +131,7 @@
         {{-- Ayuda corta (se oculta tras la primera jugada). El texto completo sigue en "¿Cómo se juega?" --}}
         <div class="mv2-ayuda mv2-pegatina" id="mv2Ayuda">
             👆 Volteá dos cartas y encontrá los pares iguales.
-            <small>👆 Embojere mokõi kuatia'atã ha ejuhu umi ojoguáva.</small>
+            <small>👆 Embojere mokõi kuatiañembosarai ha ejuhu umi ojoguáva.</small>
         </div>
     </section>
 
