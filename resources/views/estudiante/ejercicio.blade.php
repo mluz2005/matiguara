@@ -297,11 +297,8 @@
 @endsection
 
 @push('scripts')
-{{-- Audio Service --}}
-<script src="{{ asset('js/audio-service.js') }}"></script>
-
-{{-- Tone.js como fallback de audio (CDN) --}}
-<script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+{{-- El audio y la música ya los carga el layout del estudiante: no repetir esos scripts aquí
+     (cargados dos veces daban «Identifier 'AudioService' has already been declared»). --}}
 
 <script>
 /**
