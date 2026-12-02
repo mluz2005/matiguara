@@ -2,7 +2,7 @@
 
 @section('titulo', 'Mati y los números — MatiGuarã')
 
-{{-- Este juego no lleva música de fondo: así el niño puede escuchar la voz de Mati y concentrarse. --}}
+{{-- Música de fondo propia (audio/musica/mati_y_los_numeros.mp3), a volumen bajo y con botón para silenciarla, para no tapar la voz de Mati. No depende de las respuestas: no hay sonidos de acierto ni de error. --}}
 @section('musica_propia', '1')
 
 {{--
@@ -37,16 +37,52 @@
  <header class="nm-top">
   <button class="nm-ib" id="nm-salir" type="button" aria-label="Salir del juego">← <span>Salir</span></button>
   <div class="nm-prog" role="progressbar" aria-label="Avance del viaje" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="nm-prog-bar"></i></div>
+  <button class="nm-ib" id="nm-musica" type="button" aria-pressed="true" aria-label="Música de fondo">🎵</button>
   <button class="nm-ib" id="nm-voz" type="button" aria-pressed="true" aria-label="Voz de Mati">🔊</button>
  </header>
 
  <main class="nm-escena" id="nm-escena" aria-live="polite"></main>
 
  <div class="nm-aviso" id="nm-aviso" hidden role="status"></div>
+ <audio id="nm-fondo" loop preload="none">
+  <source src="{{ asset('audio/musica/mati_y_los_numeros.mp3') }}" type="audio/mpeg">
+ </audio>
 </div>
 @endsection
 
 @push('scripts')
 <script>window.NM_CFG = @json($config);</script>
 <script src="{{ asset('js/numeros.js') }}?v=2"></script>
+<script>
+// Música de fondo de «Mati y los números»: arranca con el primer toque (los navegadores no dejan antes),
+// a volumen bajo, y se silencia con el botón 🎵. Comparte la preferencia 'matiguara_musica' con los demás juegos.
+(function () {
+    var m = document.getElementById('nm-fondo'), b = document.getElementById('nm-musica');
+    if (!m || !b) return;
+    m.volume = 0.15;
+    var activa = true;
+    try { activa = localStorage.getItem('matiguara_musica') !== '0'; } catch (e) {}
+    function pintar() {
+        b.setAttribute('aria-pressed', activa ? 'true' : 'false');
+        b.textContent = activa ? '🎵' : '🔇';
+    }
+    function sonar() {
+        if (!activa || !m.paused) return;
+        var p = m.play();
+        if (p && p.catch) p.catch(function () {});
+    }
+    pintar();
+    document.addEventListener('click', sonar);
+    document.addEventListener('touchend', sonar);
+    b.addEventListener('click', function () {
+        activa = !activa;
+        try { localStorage.setItem('matiguara_musica', activa ? '1' : '0'); } catch (e) {}
+        if (activa) { sonar(); } else { m.pause(); }
+        pintar();
+    });
+    document.addEventListener('visibilitychange', function () {
+        if (document.hidden) { m.pause(); } else { sonar(); }
+    });
+})();
+</script>
 @endpush

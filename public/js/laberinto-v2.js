@@ -488,7 +488,7 @@ function arrive(){
   for(i=0;i<S.chip.length;i++){
     c=S.chip[i];
     if(!c.got&&c.x===S.tx&&c.y===S.ty){
-      c.got=true;pop();S.fx.push({k:'txt',x:c.x,y:c.y,t:performance.now(),txt:'+1'});
+      c.got=true;if(SND.chipa){play('chipa')}else{pop()}S.fx.push({k:'txt',x:c.x,y:c.y,t:performance.now(),txt:'+1'});
       say('chipa','guino');updateHUD();
     }
   }
@@ -571,6 +571,7 @@ function openObstacle(o){
   $('#t-hint').disabled=false;$('#t-aid').disabled=false;$('#t-next').hidden=true;
   $('#panel').hidden=false;$('#panel').scrollTop=0;$('#s-juego').classList.add('pn');
   say('obstaculo','piensa');
+  if(SND.problema&&P.attempts===0){play('problema')}
   if(P.attempts>=1)showHint(true);
 }
 function logMov(val,ok,ms,tipoErr,counted){
@@ -699,7 +700,7 @@ function salirADescansar(){
 function win(){
   S.mode='win';S.won=true;S.queue.length=0;
   saveSession();
-  bell();say('llegada','festeja');
+  if(SND.llegada){play('llegada')}else{bell()}say('llegada','festeja');
   S.fx.push({k:'ring',x:S.tx,y:S.ty,t:performance.now()});
   setTimeout(cerrarPartida,1300);
 }

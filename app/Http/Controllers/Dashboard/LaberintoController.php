@@ -143,6 +143,9 @@ class LaberintoController extends Controller
             'snds' => [
                 'ok'  => asset('audio/efectos/memoria_acierto.mp3'),
                 'bad' => asset('audio/efectos/memoria_error.mp3'),
+                'chipa'   => asset('audio/efectos/camino_chipa.mp3'),
+                'llegada' => asset('audio/efectos/camino_llegada.mp3'),
+                'problema' => asset('audio/efectos/camino_problema.mp3'),
             ],
         ];
 
