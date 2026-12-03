@@ -13,9 +13,9 @@ namespace App\Support;
 class AcercaDe
 {
     /** Versión que se muestra. 0.9 = versión previa a las pruebas piloto. */
-    public const VERSION = '0.9';
-    public const ESTADO_VERSION = 'Versión previa a las pruebas piloto';
-    public const FECHA = 'Octubre de 2026';
+    public const VERSION = '1.0';
+    public const ESTADO_VERSION = 'Versión posterior a las pruebas piloto';
+    public const FECHA = 'Diciembre de 2026';
 
     public const AUTORA      = 'María Luz Pesallaccia Cardozo';
     public const TUTORA      = 'Lic. Laura Vega';
