@@ -201,7 +201,7 @@
             </div>
             <div class="linea gn">
                 <span class="badge rounded-pill etiqueta-idioma">🟢 Guaraní</span>
-                <p class="texto-bilingue" id="textoGn">{{ $textoGn }}</p>
+                <p class="texto-bilingue" id="textoGn" lang="gn">{{ $textoGn }}</p>
             </div>
         </div>
 
@@ -235,13 +235,6 @@
                         onclick="reproducirAudioGn('{{ asset($ejercicio->audio_gn) }}')"
                         title="Escuchar en guaraní">
                     🔊 Guaraní
-                </button>
-            @else
-                {{-- Placeholder hasta tener las grabaciones --}}
-                <button type="button" class="mv2-btn-audio gn"
-                        title="Audio guaraní — disponible en Semana 7"
-                        disabled>
-                    🎙 Guaraní (próx.)
                 </button>
             @endif
         </div>
@@ -469,22 +462,22 @@ window.textoEsActual = @js($textoEs);
 
     // El navegador solo permite sonido tras un toque: si la música debería
     // estar sonando y todavía no lo hace, la arrancamos en el primer toque.
-    function arrancarEnPrimerToque() {
-        if (musicaActiva && musicaEl.paused) {
-            musicaEl.play().catch(() => {});
-        }
-    }
-    document.addEventListener('click', arrancarEnPrimerToque);
-    document.addEventListener('touchstart', arrancarEnPrimerToque);
+    function arrancarEnPrimerToque(e) {
+    if (e && e.target && e.target.closest && e.target.closest('#btnMusicaJuego, #btnMusica')) return;
+    if (musicaActiva && musicaEl.paused) { musicaEl.play().catch(() => {}); }
+}
+['pointerdown', 'click', 'touchstart', 'keydown'].forEach(function (ev) {
+    document.addEventListener(ev, arrancarEnPrimerToque);
+});
 
     window.toggleMusicaJuego = function() {
-        if (musicaActiva) {
-            musicaEl.pause();
-            musicaActiva = false;
-        } else {
-            musicaEl.play().catch(() => console.warn('No se pudo iniciar la música'));
-            musicaActiva = true;
-        }
+    if (musicaActiva && !musicaEl.paused) {
+        musicaEl.pause();
+        musicaActiva = false;
+    } else {
+        musicaEl.play().catch(() => console.warn('No se pudo iniciar la música'));
+        musicaActiva = true;
+    }
         localStorage.setItem(CLAVE_ACTIVA, musicaActiva ? '1' : '0');
         localStorage.setItem('matiguara_musica', musicaActiva ? '1' : '0');
         actualizarBoton();
