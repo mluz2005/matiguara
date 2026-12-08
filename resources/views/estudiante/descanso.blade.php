@@ -2,6 +2,7 @@
 
 @php $d = \App\Support\TextosComunes::DESCANSO; @endphp
 @section('titulo', \App\Support\TextosComunes::unido($d['pestana']))
+@section('musica_propia', '1')
 
 {{--
     VISTA: estudiante/descanso.blade.php  (RN-L10, RN-L11)
@@ -14,6 +15,8 @@
 --}}
 
 @section('contenido')
+<audio id="musicaDescanso" src="{{ asset('audio/musica/cuando_mati_duerme.mp3') }}" loop preload="auto"></audio>
+
 <div class="tarjeta-infantil bg-white p-4 text-center mt-3" id="descanso"
      data-vuelve-en="{{ (int) $vuelveEnSeg }}">
     <img src="{{ asset('img/numeros/mati-durmiendo.webp') }}" alt="{{ \App\Support\TextosComunes::unido($d['imagen']) }}"
@@ -66,6 +69,27 @@
 @push('scripts')
 <script>
 (function () {
+    var el = document.getElementById('musicaDescanso');
+    if (!el) return;
+    el.volume = 0.5;
+    var activa = localStorage.getItem('matiguara_musica') !== '0';
+    function arrancar(e) {
+        if (e && e.target && e.target.closest && e.target.closest('#btnMusica')) return;
+        if (activa && el.paused) { el.play().catch(function () {}); }
+    }
+    ['pointerdown', 'click', 'touchstart', 'keydown'].forEach(function (ev) {
+        document.addEventListener(ev, arrancar);
+    });
+    if (activa) { el.play().catch(function () {}); }
+    window.MusicaPropia = { alternar: function () {
+        if (activa && !el.paused) { el.pause(); activa = false; }
+        else { el.play().catch(function () {}); activa = true; }
+        return activa;
+    } };
+})();
+</script>
+<script>
+(function () {
     var caja = document.getElementById('descanso');
     var resto = parseInt(caja.dataset.vuelveEn, 10) || 0;
     var fin = Date.now() + resto * 1000;
@@ -84,6 +108,8 @@
         if (seg <= 0) {
             poner(TX.listo, '');
             volver.classList.remove('d-none');
+            var musica = document.getElementById('musicaDescanso');
+            if (musica) { musica.pause(); }
             clearInterval(id);
             return;
         }
