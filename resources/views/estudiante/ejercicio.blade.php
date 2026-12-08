@@ -201,7 +201,7 @@
             </div>
             <div class="linea gn">
                 <span class="badge rounded-pill etiqueta-idioma">🟢 Guaraní</span>
-                <p class="texto-bilingue" id="textoGn">{{ $textoGn }}</p>
+                <p class="texto-bilingue" id="textoGn" lang="gn">{{ $textoGn }}</p>
             </div>
         </div>
 
@@ -235,13 +235,6 @@
                         onclick="reproducirAudioGn('{{ asset($ejercicio->audio_gn) }}')"
                         title="Escuchar en guaraní">
                     🔊 Guaraní
-                </button>
-            @else
-                {{-- Placeholder hasta tener las grabaciones --}}
-                <button type="button" class="mv2-btn-audio gn"
-                        title="Audio guaraní — disponible en Semana 7"
-                        disabled>
-                    🎙 Guaraní (próx.)
                 </button>
             @endif
         </div>
