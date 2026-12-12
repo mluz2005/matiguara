@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>App Educativa Bilingüe — UNAE Encarnación</title>
+    <title>App Educativa Bilingüe — MatiGuarã</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
           rel="stylesheet"
           integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
@@ -35,7 +35,7 @@
         <div class="col-12 mb-5">
             <h1 class="text-white fw-bold display-5">🎓 App Educativa Bilingüe</h1>
             <p class="text-white fs-5">Matemáticas en castellano y guaraní — Primer Ciclo EEB</p>
-            <p class="text-white">FACAT — Universidad Autónoma de Encarnación 2026</p>
+            <p class="text-white">MatiGuarã 2026</p>
         </div>
 
         {{-- Tarjeta Estudiante --}}

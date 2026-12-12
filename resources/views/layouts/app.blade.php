@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     @include('partials.pwa-head')
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('titulo', 'App Educativa Bilingüe') — UNAE</title>
+    <title>@yield('titulo', 'App Educativa Bilingüe') — MatiGuarã</title>
 
     {{--
         LAYOUT PRINCIPAL — layouts/app.blade.php
@@ -30,7 +30,7 @@
     <style>
         /* ── Variables de color del sistema ──────────────────────────────── */
         :root {
-            --color-primary:   #1B3361;  /* Azul UNAE */
+            --color-primary:   #1B3361;  /* Azul principal */
             --color-secondary: #0E6B7D;  /* Teal diagnóstico */
             --color-success:   #177040;  /* Verde logros */
             --color-warning:   #8A5A00;  /* Ámbar configuración */
@@ -242,7 +242,7 @@
     <footer class="bg-white border-top py-3 mt-auto">
         <div class="container-fluid">
             <small class="text-muted">
-                App Educativa Bilingüe — FACAT-UNAE Encarnación 2026
+                App Educativa Bilingüe — 2026
                 &nbsp;|&nbsp; Pesallaccia Cardozo, M. L.
                 &nbsp;|&nbsp; <a href="{{ route('acerca') }}" class="text-muted">Acerca de</a>
                 &nbsp;·&nbsp; v{{ \App\Support\AcercaDe::VERSION }}

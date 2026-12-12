@@ -1,6 +1,6 @@
 # MatiGuarã — Aplicación educativa gamificada con módulo bilingüe (español–guaraní)
 
-**Pesallaccia Cardozo, María Luz — FACAT-UNAE Encarnación, 2026**
+**Pesallaccia Cardozo, María Luz — 2026**
 *Proyecto de Grado — Licenciatura en Análisis de Sistemas Informáticos*
 
 Aplicación web para el aprendizaje de la matemática básica en el primer ciclo de la Educación
@@ -244,4 +244,4 @@ Limitaciones conocidas:
 
 ---
 
-*TFG — Pesallaccia Cardozo, M. L. | FACAT-UNAE Encarnación | 2026*
+*TFG — Pesallaccia Cardozo, M. L. | 2026*

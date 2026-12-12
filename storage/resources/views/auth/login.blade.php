@@ -56,7 +56,6 @@
                 <div class="logo-header">
                     <div class="icono"><i class="bi bi-mortarboard-fill"></i></div>
                     <h4 class="fw-bold mt-2 mb-0">App Educativa Bilingüe</h4>
-                    <small class="opacity-75">FACAT — Universidad Autónoma de Encarnación</small>
                 </div>
 
                 <div class="card-body p-4">

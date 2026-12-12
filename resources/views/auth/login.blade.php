@@ -34,7 +34,6 @@
             <div class="lg2-saludo">
                 <h1>MatiGuarã</h1>
                 <p>App Educativa Bilingüe</p>
-                <small>FACAT — Universidad Autónoma de Encarnación</small>
             </div>
         </div>
     </section>
