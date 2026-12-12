@@ -36,7 +36,6 @@
                 <h1>{{ $fm['titulo']['es'] }}<span class="lg2-gn" lang="gn">{{ $fm['titulo']['gn'] }}</span></h1>
                 <p>{{ $fm['subtitulo']['es'] }}</p>
                 <p class="gn" lang="gn">{{ $fm['subtitulo']['gn'] }}</p>
-                <small>MatiGuarã — FACAT, Universidad Autónoma de Encarnación</small>
             </div>
         </div>
     </section>

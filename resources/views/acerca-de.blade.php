@@ -59,8 +59,6 @@
                 <dd class="col-sm-8">{{ \App\Support\AcercaDe::AUTORA }}</dd>
                 <dt class="col-sm-4">Tutora</dt>
                 <dd class="col-sm-8">{{ \App\Support\AcercaDe::TUTORA }}</dd>
-                <dt class="col-sm-4">Institución</dt>
-                <dd class="col-sm-8">{{ \App\Support\AcercaDe::INSTITUCION }}</dd>
                 <dt class="col-sm-4">Trabajo</dt>
                 <dd class="col-sm-8 mb-0">{{ \App\Support\AcercaDe::TRABAJO }}</dd>
             </dl>

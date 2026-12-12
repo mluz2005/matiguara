@@ -31,7 +31,8 @@ class PantallaInicioTest extends TestCase
 
         $r->assertSee('id="burbujaInfo"', false);
         $r->assertSee('Primer Ciclo EEB');
-        $r->assertSee('Universidad Autónoma de Encarnación 2026');
+        $r->assertSee('MatiGuarã 2026');
+        $r->assertDontSee('Universidad Autónoma de Encarnación');
         $r->assertSee(route('acerca'), false);
     }
 

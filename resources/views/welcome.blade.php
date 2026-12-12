@@ -180,7 +180,7 @@
             <div>
                 <div id="burbujaInfo" class="burbuja" hidden>
                     <p>Primer Ciclo EEB</p>
-                    <p>FACAT — Universidad Autónoma de Encarnación 2026</p>
+                    <p>MatiGuarã 2026</p>
                     <a href="{{ route('acerca') }}">ℹ️ Acerca de MatiGuarã</a>
                 </div>
             </div>

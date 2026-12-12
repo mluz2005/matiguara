@@ -19,14 +19,13 @@ class AcercaDe
 
     public const AUTORA      = 'María Luz Pesallaccia Cardozo';
     public const TUTORA      = 'Lic. Laura Vega';
-    public const INSTITUCION = 'FACAT — Universidad Autónoma de Encarnación (UNAE)';
     public const TRABAJO     = 'Proyecto de Grado 2026 — Licenciatura en Análisis de Sistemas Informáticos';
 
     /**
      * Correo de contacto o soporte. Si se deja en null, las pantallas muestran
      * "Consultá con tu docente" en lugar de un correo.
      */
-    public const CONTACTO = 'maria.pesallaccia15@unae.edu.py';
+    public const CONTACTO = null;
 
     /** Créditos de música, sonidos y tecnologías. */
     public static function creditos(): array
